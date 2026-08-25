@@ -5,11 +5,6 @@ M.Sc. Space Science and Technology Student and Physics Graduate
 ---
 
 
-
-Physics & Space Science Student
-
----
-
 ## About Me
 
 I am a passionate space science student with broad interests spanning atmospheric science, astronomy, astrophysics, and Meteorology. I recently completed a summer research internship at the Indian Institute of Space Science and Technology (IIST) focusing on space debris. I am fascinated by understanding celestial phenomena, planetary atmospheres, and space sustainability through observational data and theoretical modeling.
