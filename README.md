@@ -1,16 +1,54 @@
-## Hi there 👋
+## Hi, I'm Anupama A S 👋
 
-<!--
-**Anupamaanil808/Anupamaanil808** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. Space Science and Technology Student and Physics Graduate
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi, I'm Anupama A S
+
+Physics & Space Science Student
+
+---
+
+## About Me
+
+I am a passionate space science student with broad interests spanning atmospheric science, astronomy, astrophysics, and Meteorology. I recently completed a summer research internship at the Indian Institute of Space Science and Technology (IIST) focusing on space debris. I am fascinated by understanding celestial phenomena, planetary atmospheres, and space sustainability through observational data and theoretical modeling.
+
+---
+
+## Research Interests
+
+* Cosmology
+* High Energy Astrophysics
+* Space Weather
+* Blackholes
+* Atmospheric Science & Meteorology
+* Observational & Theoretical Astrophysics
+* Astronomy & Celestial Mechanics
+* Space Debris & Orbital Dynamics
+* Space Situational Awareness (SSA)
+  
+
+---
+
+## Technical Skills
+
+* Python
+* Fortran
+* Statistical Plotting and Data Analysis
+* SAOImage DS9
+* FITS File Handling
+* MS Office Tools
+
+---
+
+## Projects & Internships
+
+* **Understanding Space Debris:** Summer Research Internship Project at IIST (Indian Institute of Space Science and Technology)
+
+---
+
+## Connect with Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/anupamaanil05)
+- 📧 Email: thekkummuryanupamaanil@gmail.com
