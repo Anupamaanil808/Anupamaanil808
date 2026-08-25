@@ -4,7 +4,7 @@ M.Sc. Space Science and Technology Student and Physics Graduate
 
 ---
 
-# Hi, I'm Anupama A S
+
 
 Physics & Space Science Student
 
